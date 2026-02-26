@@ -13,3 +13,9 @@ https://qiita.com/popolocrois123/private/684242a8740caee8664e
 match文：  
 基礎：　https://qiita.com/popolocrois123/private/727d6e608f3c15d790de  
 応用：　https://qiita.com/popolocrois123/private/af8f736a1c2ce6414302  
+
+
+
+# linux の基礎
+tarコマンド：アーカイブの作成
+https://qiita.com/popolocrois123/private/c2048911f8e91051dba3
