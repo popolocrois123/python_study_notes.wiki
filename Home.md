@@ -27,5 +27,7 @@ SQLのダウンロード
 https://qiita.com/popolocrois123/private/fcfac2f28a0141413250
 DB Browserの使い方
 https://qiita.com/popolocrois123/private/c20f929f0c9dab698139
+Pythonとの併用
+https://qiita.com/popolocrois123/private/c47a09fe8b6a91b4bf4f
 
 
