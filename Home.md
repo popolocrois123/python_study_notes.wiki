@@ -25,5 +25,7 @@ https://qiita.com/popolocrois123/private/c2048911f8e91051dba3
 # SQL
 SQLのダウンロード
 https://qiita.com/popolocrois123/private/fcfac2f28a0141413250
+DB Browserの使い方
+https://qiita.com/popolocrois123/private/c20f929f0c9dab698139
 
 
