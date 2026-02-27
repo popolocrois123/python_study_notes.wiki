@@ -19,3 +19,11 @@ match文：
 # linux の基礎
 tarコマンド：アーカイブの作成
 https://qiita.com/popolocrois123/private/c2048911f8e91051dba3
+
+
+
+# SQL
+SQLのダウンロード
+https://qiita.com/popolocrois123/private/fcfac2f28a0141413250
+
+
